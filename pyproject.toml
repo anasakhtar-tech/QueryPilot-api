@@ -1,0 +1,26 @@
+[project]
+name = "querypilot-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Md Anas Akhtar", email = "anasakhtar029@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.170.8",
+    "google-genai>=3.12.0",
+    "psycopg[binary]>=3.3.11",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.5",
+    "sqlalchemy>=2.1.10",
+    "sqlparse>=0.6.1",
+    "uvicorn[standard]>=0.58.0",
+]
+
+[project.scripts]
+querypilot-api = "querypilot_api:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
